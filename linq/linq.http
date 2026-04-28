@@ -1,0 +1,6 @@
+@linq_HostAddress = http://localhost:5195
+
+GET {{linq_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
